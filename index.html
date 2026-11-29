@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЦенаСкаут — Экономь умно. Живи спокойно.</title>
+  <meta name="description" content="ЦенаСкаут — мобильное приложение, которое помогает россиянам экономить 4–8 тысяч рублей в месяц. Сканирование чеков, сравнение цен, умный бюджет до зарплаты." />
+  <meta name="theme-color" content="#0A1628" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="ЦенаСкаут">
+        <svg class="logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="48" height="48" rx="12" fill="#0A1628"/>
+          <circle cx="24" cy="22" r="10" stroke="#00C853" stroke-width="2.5"/>
+          <circle cx="24" cy="22" r="4" fill="#00C853"/>
+          <path d="M24 32v6M18 38h12" stroke="#00C853" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M31 15l4-4M17 15l-4-4" stroke="#00C853" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Цена<span>Скаут</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#features">Возможности</a>
+        <a href="#how">Как работает</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#cta" class="btn btn-sm btn-primary">Скачать</a>
+      </nav>
+      <button class="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="badge">Уже помогают экономить тысячам семей</div>
+        <h1>Перестань<br><span class="gradient">переплачивать</span></h1>
+        <p class="hero-sub">
+          ЦенаСкаут показывает, где сейчас реально дешевле, 
+          и помогает дотянуть до зарплаты без стресса.
+          В среднем <strong>4–8 000 ₽</strong> экономии каждый месяц.
+        </p>
+        <div class="hero-cta">
+          <a href="#cta" class="btn btn-primary btn-lg">Начать экономить</a>
+          <a href="#how" class="btn btn-ghost btn-lg">Как это работает</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-value">4–8k ₽</div>
+            <div class="stat-label">экономии в месяц</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">15+</div>
+            <div class="stat-label">сетей и маркетплейсов</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">1 клик</div>
+            <div class="stat-label">сканирование чека</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="app-header">
+              <div class="app-logo-sm">ЦС</div>
+              <div class="app-balance">До зарплаты: <strong>12 450 ₽</strong></div>
+            </div>
+            <div class="app-card">
+              <div class="app-card-title">Лучшие цены сегодня</div>
+              <div class="price-row">
+                <span>Молоко 1л</span>
+                <span class="price-best">68 ₽ · Пятёрочка</span>
+              </div>
+              <div class="price-row">
+                <span>Хлеб белый</span>
+                <span class="price-best">42 ₽ · Магнит</span>
+              </div>
+              <div class="price-row">
+                <span>Яйца С1 10шт</span>
+                <span class="price-best">89 ₽ · Лента</span>
+              </div>
+            </div>
+            <div class="app-card savings">
+              <div class="savings-label">Сэкономлено в этом месяце</div>
+              <div class="savings-value">6 840 ₽</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Всё, что нужно для реальной экономии</h2>
+        <p>Не просто учёт трат — умный помощник, который работает на вас каждый день</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon">📸</div>
+          <h3>Сканирование чеков</h3>
+          <p>Сфотографируй чек — и все товары с ценами автоматически попадут в приложение. OCR работает с любыми российскими сетями.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⚖️</div>
+          <h3>Сравнение цен</h3>
+          <p>Актуальные цены в Пятёрочке, Магните, Ленте, ВкусВилле, Перекрёстке, Дикси + Ozon, Wildberries и Яндекс Маркет.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">📅</div>
+          <h3>Бюджет «до зарплаты»</h3>
+          <p>Умный персональный бюджет, который показывает, сколько реально можно тратить каждый день до следующей зарплаты.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🍽️</div>
+          <h3>Меню на неделю</h3>
+          <p>Генерация меню с минимальным бюджетом с учётом того, что уже есть дома. Экономия без жертв вкусом.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">🔔</div>
+          <h3>Персональные акции</h3>
+          <p>Уведомления только о тех акциях, которые действительно полезны именно вам — под ваши привычки и списки.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">👨‍👩‍👧‍👦</div>
+          <h3>Семейный доступ</h3>
+          <p>Общие списки покупок и единый бюджет. Вся семья экономит вместе — без хаоса в чатах.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <div class="container">
+      <div class="section-header">
+        <h2>Как это работает</h2>
+        <p>Три простых шага до реальной экономии</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Сканируй чеки</h3>
+          <p>После каждой покупки просто сфотографируй чек. Мы автоматически разберём товары и цены.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Смотри, где дешевле</h3>
+          <p>Перед следующей покупкой открой приложение — увидишь, в какой сети сейчас выгоднее.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Экономь без стресса</h3>
+          <p>Бюджет «до зарплаты» и умное меню помогают жить спокойно и не залезать в долги.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2>Простые и честные тарифы</h2>
+        <p>Начни бесплатно. Переходи на Premium, когда почувствуешь ценность.</p>
+      </div>
+      <div class="pricing-cards">
+        <div class="price-card">
+          <div class="price-name">Бесплатно</div>
+          <div class="price-amount">0 ₽</div>
+          <ul class="price-features">
+            <li>Сканирование чеков</li>
+            <li>Сравнение цен (4–5 сетей)</li>
+            <li>Базовый бюджет</li>
+            <li>Список покупок</li>
+            <li>Реклама</li>
+          </ul>
+          <a href="#cta" class="btn btn-outline">Начать бесплатно</a>
+        </div>
+        <div class="price-card popular">
+          <div class="popular-badge">Рекомендуем</div>
+          <div class="price-name">Premium</div>
+          <div class="price-amount">299 ₽<span>/мес</span></div>
+          <div class="price-year">или 2 490 ₽/год (экономия 17%)</div>
+          <ul class="price-features">
+            <li>Все сети и маркетплейсы</li>
+            <li>Умное меню на неделю</li>
+            <li>Семейный доступ</li>
+            <li>Расширенная аналитика</li>
+            <li>Без рекламы</li>
+            <li>Приоритетные уведомления</li>
+          </ul>
+          <a href="#cta" class="btn btn-primary">Подключить Premium</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="cta">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Готов начать экономить?</h2>
+        <p>Присоединяйся к тем, кто уже тратит меньше и живёт спокойнее.</p>
+        <div class="store-buttons">
+          <a href="#" class="store-btn" aria-label="Скоро в App Store">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <div>
+              <small>Скоро в</small>
+              <strong>App Store</strong>
+            </div>
+          </a>
+          <a href="#" class="store-btn" aria-label="Скоро в RuStore">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M3 20.5v-17c0-.59.34-1.11.84-1.35L13.69 12l-9.85 9.85c-.5-.25-.84-.76-.84-1.35zm13.81-5.38L6.05 21.34l8.49-8.49 2.27 2.27zm-.5-6.01l2.26 2.26-2.26 2.26L6.05 2.66l10.26 6.45z"/></svg>
+            <div>
+              <small>Скоро в</small>
+              <strong>RuStore</strong>
+            </div>
+          </a>
+        </div>
+        <p class="cta-note">Следи за обновлениями в Telegram — там первыми узнаешь о запуске и получишь бонусы.</p>
+        <a href="https://t.me/" class="btn btn-ghost" target="_blank" rel="noopener">Перейти в Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <svg class="logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="12" fill="#0A1628"/>
+            <circle cx="24" cy="22" r="10" stroke="#00C853" stroke-width="2.5"/>
+            <circle cx="24" cy="22" r="4" fill="#00C853"/>
+            <path d="M24 32v6M18 38h12" stroke="#00C853" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <span class="logo-text">Цена<span>Скаут</span></span>
+        </a>
+        <p>Умный помощник для реальной экономии российских семей.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Продукт</h4>
+          <a href="#features">Возможности</a>
+          <a href="#pricing">Тарифы</a>
+          <a href="#how">Как работает</a>
+        </div>
+        <div>
+          <h4>Компания</h4>
+          <a href="https://github.com/abrorismurzaev2-cpu/cena-scout">GitHub</a>
+          <a href="#">Контакты</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 ЦенаСкаут. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
