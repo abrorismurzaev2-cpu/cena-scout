@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>ЦенаСкаут — Экономь умно</title>
+  <meta name="description" content="Сканируй чеки, сравнивай цены, держи бюджет до зарплаты. Экономия 4–8 000 ₽ в месяц." />
+  <meta name="theme-color" content="#0A1628" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <nav class="glass-nav">
+    <a class="brand" href="#">
+      <div class="brand-icon">ЦС</div>
+      <span>ЦенаСкаут</span>
+    </a>
+    <div class="nav-links">
+      <a href="#scan">Сканер</a>
+      <a href="#prices">Цены</a>
+      <a href="#budget">Бюджет</a>
+    </div>
+    <button class="glass-btn primary" id="btnPremium">Premium</button>
+  </nav>
+  <main>
+    <section class="hero glass-panel">
+      <div class="hero-top">
+        <div>
+          <p class="eyebrow">Сегодня · 29 ноября</p>
+          <h1>До зарплаты<br><span class="accent">12 450 ₽</span></h1>
+        </div>
+        <div class="savings-pill">
+          <span class="pill-label">Сэкономлено</span>
+          <span class="pill-value">+6 840 ₽</span>
+        </div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-bar"><div class="progress-fill" style="width:62%"></div></div>
+        <div class="progress-meta">
+          <span>Осталось 11 дней</span>
+          <span>~1 132 ₽ / день</span>
+        </div>
+      </div>
+    </section>
+    <section class="actions">
+      <button class="action-card glass-card" id="btnScan">
+        <div class="action-icon">📷</div>
+        <div class="action-text"><strong>Сканировать чек</strong><span>OCR за 2 секунды</span></div>
+      </button>
+      <button class="action-card glass-card" id="btnCompare">
+        <div class="action-icon">⚖️</div>
+        <div class="action-text"><strong>Сравнить цены</strong><span>15+ сетей</span></div>
+      </button>
+      <button class="action-card glass-card" id="btnMenu">
+        <div class="action-icon">🍽️</div>
+        <div class="action-text"><strong>Меню на неделю</strong><span>Минимальный бюджет</span></div>
+      </button>
+    </section>
+    <section id="prices" class="glass-panel section">
+      <div class="section-head">
+        <h2>Лучшие цены сегодня</h2>
+        <a href="#" class="link">Все →</a>
+      </div>
+      <div class="price-list" id="priceList"></div>
+    </section>
+    <section id="budget" class="glass-panel section">
+      <div class="section-head"><h2>Бюджет до зарплаты</h2></div>
+      <div class="budget-grid">
+        <div class="budget-item"><span class="b-label">Продукты</span><div class="b-bar"><div style="width:70%"></div></div><span class="b-val">4 200 ₽</span></div>
+        <div class="budget-item"><span class="b-label">Бытовая химия</span><div class="b-bar"><div style="width:35%"></div></div><span class="b-val">890 ₽</span></div>
+        <div class="budget-item"><span class="b-label">Прочее</span><div class="b-bar"><div style="width:20%"></div></div><span class="b-val">1 120 ₽</span></div>
+      </div>
+    </section>
+    <div class="modal" id="scanModal" hidden>
+      <div class="modal-backdrop"></div>
+      <div class="modal-sheet glass-panel">
+        <h3>Сканирование чека</h3>
+        <p class="muted">В демо режиме нажмите «Симулировать»</p>
+        <div class="scan-demo"><div class="scan-frame"><div class="scan-line"></div><span>Наведите камеру на чек</span></div></div>
+        <button class="glass-btn primary full" id="btnSimulate">Симулировать распознавание</button>
+        <button class="glass-btn full" id="btnCloseScan">Закрыть</button>
+      </div>
+    </div>
+  </main>
+  <footer class="glass-footer">
+    <p>ЦенаСкаут · Данные демо · <a href="https://github.com/abrorismurzaev2-cpu/cena-scout">GitHub</a></p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
